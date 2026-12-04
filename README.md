@@ -1,6 +1,9 @@
 # Zarządzanie projektem wdrożeniowym
 Projekt na zaliczenie przedmiotu "Zarządzanie Projektem Wdrozeniowym"
 
+## Funkcjonalnosć projektu
+Projekt wyswietla tekst "Grupa trzecia melduje się!" i imiona członków projektu poprzedzone słowem "Cześć".
+
 ## Technologie
 - Python
 
