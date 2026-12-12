@@ -1,11 +1,12 @@
 print("Grupa trzecia melduje się!")
 
-names = ["Filip M."]
+names = ["Filip M.", "Grzegorz P."]
 
 def hello(name):
   print(f"Cześć {name}")
 
 hello("Filip")
+hello("Grzegorz")
 
 #PLAN:
 #Każdy dodaje swoje imię do listy i wywołuje hello() ze swoim imieniem
