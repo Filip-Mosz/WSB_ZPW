@@ -66,5 +66,5 @@ Aby zatrzymać aplikację, użyj skrótu:
 
 - Filip M. - zarządzajacy repozytorium
 - Filip S. - [wymysl rolę i scommituj zmiany]
-- Grzegorz P. - tester automatyzujący
+- Grzegorz P. - tester automatyzujący i funkcjonalny
 - Radosław W. - [wymysl rolę i scommituj zmiany]
